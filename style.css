@@ -1,0 +1,68 @@
+/* Задаваме основен шрифт и премахваме отстоянията по подразбиране */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER - Горната част със заглавието */
+header {
+    background-color: #4CAF50; /* Зелен фон */
+    color: white;              /* Бял текст */
+    padding: 20px;             /* Отстояние вътре в блока */
+    text-align: center;        /* Центриран текст */
+}
+
+/* НАВИГАЦИЯ */
+nav {
+    background-color: #333; /* Тъмен фон */
+}
+
+nav ul {
+    list-style-type: none;      /* Премахваме булетите */
+    margin: 0;
+    padding: 10px;
+    display: flex;              /* Подреждаме в редица */
+    justify-content: center;    /* Центрираме елементите */
+}
+
+nav li {
+    margin: 0 15px;             /* Разстояние между елементите */
+}
+
+nav a {
+    color: white;               /* Цвят на линковете */
+    text-decoration: none;      /* Без подчертаване */
+}
+
+/* MAIN - Основна част на страницата */
+main {
+    padding: 20px; /* Вътрешно отстояние */
+}
+
+/* SECTION - Всяка отделна секция */
+section {
+    margin-bottom: 20px; /* Разстояние между секциите */
+}
+
+/* BUTTON - Бутонът "Научи повече" */
+button {
+    background-color: #008CBA;  /* Син фон */
+    color: white;               /* Бял текст */
+    padding: 10px 20px;         /* Размер на бутона */
+    border: none;               /* Без рамка */
+    cursor: pointer;            /* Показва ръка при посочване */
+}
+
+/* Стилизиране при посочване с мишка */
+button:hover {
+    background-color: #006f94;  /* По-тъмен син при hover */
+}
+
+/* FOOTER - Долната част на сайта */
+footer {
+    background-color: #f1f1f1;  /* Светлосив фон */
+    text-align: center;         /* Центриран текст */
+    padding: 15px;
+    margin-top: 20px; 
+}
